@@ -1,0 +1,6 @@
+# Word replacement dictionary
+# Format: wrong_word -> correct_word
+# One mapping per line. Lines starting with # are comments.
+#
+# Examples:
+weyland -> Wayland

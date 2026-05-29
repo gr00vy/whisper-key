@@ -1,0 +1,11 @@
+{
+    "whisper_cpp_path": "/home/username/p/whisper.cpp",
+    "model": "models/ggml-large-v3-turbo-q8_0.bin",
+    "language": "auto",
+    "hotkey": "F9",
+    "threads": 4,
+    "use_gpu": true,
+    "transcription_complete_sound": "/usr/share/sounds/freedesktop/stereo/complete.oga",
+    "sample_rate": 16000,
+    "channels": 1
+}
